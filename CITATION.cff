@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Upwind transport: verification programs"
+authors:
+  - family-names: "Nguyen"
+    given-names: "Quan Ba Hong"
+    affiliation: "Laboratory of Applied Mathematics and Intelligent Computing (LAMIC), School of Technology (SoT), University of Management and Technology, Ho Chi Minh City (UMT HCMC), No. 2, 60CL Street, Quarter~19, Cat Lai Ward, Thu Duc City, Ho Chi Minh City 700000, Vietnam"
+version: "1.0.0"
+date-released: "2026-12-23"
+license: MIT
+repository-code: "https://github.com/NQBH/upwind-uniform-mesh"

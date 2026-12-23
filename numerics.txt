@@ -1,0 +1,4 @@
+Exact EE, irregular steps 200 E, U, E/U, % premium, leading term 5.8930927160 5.6630221404 1.0406268190 4.0626819009 5.8632301428
+Exact EE, irregular steps 125 E, U, E/U, % premium, leading term 3.9520541411 0.5000000000 7.9041082822 690.4108282228 3.9088200952
+One step, period four 16/25
+One step, period four 147/200

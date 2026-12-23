@@ -1,0 +1,2 @@
+Exact equality of the two error computations for all six examples.
+Tied branches 3 and 4. Unit value 125/128. Plateau 648/625.

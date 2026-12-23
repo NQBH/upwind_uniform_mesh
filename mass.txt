@@ -1,0 +1,4 @@
+Bernoulli multisets over five probabilities, lengths 1 through 9: 2001
+Additional endpoint or longer schedules: 12
+Tied winners, integer means, half-integer means: 36 131 134
+All exact mass and coefficient checks passed.

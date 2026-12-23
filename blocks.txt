@@ -1,0 +1,11 @@
+Count laws: 195
+at switch 552
+beyond switch 1104
+both ends below offset 762
+lists 4056
+one cell 420
+saturated 3035
+surplus 3256
+ties 5
+two cells 324
+All centered minimum and local constant checks passed.

@@ -1,0 +1,26 @@
+rho = 1/2, sigma = 5/2, winning N = [3, 4]
+rho = 1/2, sigma = 9/2, winning N = [5, 6]
+rho = 9/10, sigma = 51/20, winning N = [4]
+rho = 2/3, sigma = 5, winning N = [6]
+above transition = 571
+at transition = 12
+below transition = 18
+blocks checked = 601
+blocks with a trial-floor width = 399
+equality blocks = 24
+left pads = 110
+longest descent = 6
+moves checked = 1483
+moves with tied widest choices = 455
+moves with zero fixed offset = 434
+offset reaches floor first = 821
+right pads = 86
+several cells removed on one side = 280
+short padded lists = 45
+simultaneous stops = 307
+single retained cell = 138
+strict without a move = 21
+terminal states = 146
+uniform comparisons with c > b = 16
+width reaches b first = 355
+All rational descent checks passed.

@@ -1,0 +1,23 @@
+Exact Euler checks on unit cells, nu = 1/2
+  n = 1: maximum 9/16 at offsets 1/4 and 3/4
+  n = 2j: maximum (j + 1/2) binom(2j,j) / 4^j at offset 1/2
+  j = 1..64, 128, 256, 512 (67 exact comparisons)
+Numerical illustration of the 3/8 coefficient
+    j    sqrt(pi*j) E(1) - j
+    4    0.361898149
+   16    0.371616775
+   64    0.374147660
+  256    0.374786511
+  512    0.374893222
+Complex phase diagnostics, absolute tolerance 1e-11
+  rho = 1/2. Schedules: (1/2) x 7, (1/2,1/10) x 6,
+  (1/8,1/2,1/3,1/4) x 3. All phases, y/w = 0, 2/5, 1.
+  theta = 2*pi*r/(16*m), r = -32..32, plus +/-1/37
+  Compare H_theta with the edge law on the line.
+  m   widths                  two-lap bounds   characteristic functions
+  1   1                          67              603
+  2   1/2,3/2                    67             1206
+  3   1/2,1/2,2                  67             1809
+  4   1/2,5/4,3/4,3/2            67             2412
+  Total                         268             6030
+All finite checks passed.

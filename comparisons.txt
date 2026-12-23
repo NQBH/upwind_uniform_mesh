@@ -1,0 +1,25 @@
+Orders, one step: 16/25 147/200
+Euler table, unit, alternating, ratio, leading 5.6630221404 5.8930927160 1.0406268190 5.8632301428
+Euler table, unit, alternating, ratio, leading 0.5000000000 3.9520541411 7.9041082822 3.9088200952
+Oscillating steps: pairs, travel, norm, Gaussian, difference, scaled difference
+1 3/5 0.914666667 0.529256743 0.385409924 0.298537243
+4 12/5 1.176749781 1.058513486 0.118236295 0.183170881
+16 48/5 2.242534524 2.117026971 0.125507552 0.388870929
+64 192/5 4.267882042 4.234053943 0.033828099 0.209625064
+256 768/5 8.500217997 8.468107885 0.032110112 0.397958167
+Central binomial checks 6
+Ceiling strictly between 0.29249089379412 and 0.29249089379413
+Count laws 11
+at transition 332
+beyond transition 8619
+constructed optimizers 302
+lists 12610
+matches equality 46
+neither end fits 4794
+saturated 6551
+single positive overlap 411
+winning branches 15
+winning branches from ties 8
+Periodic mesh-schedule pairs 864
+Negative-S1 maximizer, exact period 228806565434 S1 -19683/9007199254740992
+All checks passed.
